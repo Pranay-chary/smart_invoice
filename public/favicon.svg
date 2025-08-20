@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circle background -->
+  <circle cx="256" cy="256" r="256" fill="#2563EB"/>
+  
+  <!-- Invoice/Document shape -->
+  <path d="M176 128h160c17.7 0 32 14.3 32 32v192c0 17.7-14.3 32-32 32H176c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32z" fill="white"/>
+  
+  <!-- Lines representing text -->
+  <rect x="192" y="192" width="128" height="16" rx="8" fill="#BFDBFE"/>
+  <rect x="192" y="240" width="128" height="16" rx="8" fill="#BFDBFE"/>
+  <rect x="192" y="288" width="80" height="16" rx="8" fill="#BFDBFE"/>
+  
+  <!-- Dollar symbol -->
+  <path d="M270 180c0-2.8-2.2-5-5-5h-18c-2.8 0-5 2.2-5 5v12h28v-12zM242 320c0 2.8 2.2 5 5 5h18c2.8 0 5-2.2 5-5v-12h-28v12z" fill="#3B82F6"/>
+  <rect x="242" y="192" width="28" height="116" fill="#3B82F6"/>
+</svg>

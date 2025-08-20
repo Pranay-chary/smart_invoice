@@ -1,0 +1,80 @@
+{
+  "common": {
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "all": "Todos",
+    "status": "Estado",
+    "category": "Categoría",
+    "dateRange": "Rango de Fechas",
+    "actions": "Acciones",
+    "view": "Ver",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "refresh": "Actualizar",
+    "loading": "Cargando...",
+    "daysBefore": "días antes"
+  },
+  "auth": {
+    "login": "Iniciar Sesión",
+    "register": "Registrarse",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "confirmPassword": "Confirmar Contraseña",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "loginButton": "Iniciar Sesión",
+    "registerButton": "Crear Cuenta",
+    "loginSuccess": "¡Inicio de sesión exitoso!",
+    "loginError": "Credenciales inválidas",
+    "registerSuccess": "¡Cuenta creada exitosamente!"
+  },
+  "dashboard": {
+    "title": "Panel de Control",
+    "subtitle": "Resumen de tus datos financieros",
+    "uploadInvoice": "Subir Factura",
+    "stats": {
+      "totalInvoices": "Total de Facturas",
+      "monthlySpend": "Gasto Mensual",
+      "activeSubscriptions": "Suscripciones Activas",
+      "upcomingPayments": "Próximos Pagos"
+    },
+    "charts": {
+      "monthlySpending": "Tendencia de Gasto Mensual",
+      "categoryBreakdown": "Desglose por Categoría"
+    },
+    "recentInvoices": "Facturas Recientes",
+    "upcomingSubscriptions": "Próximas Suscripciones",
+    "noInvoices": "No se encontraron facturas",
+    "noSubscriptions": "No hay próximas suscripciones"
+  },
+  "invoices": {
+    "title": "Facturas",
+    "subtitle": "Gestiona y rastrea tus facturas",
+    "upload": "Subir Factura",
+    "list": "Lista de Facturas",
+    "searchPlaceholder": "Buscar por proveedor o descripción...",
+    "noInvoices": "No se encontraron facturas",
+    "uploadFirst": "Sube tu primera factura",
+    "uploadTitle": "Subir Facturas",
+    "uploadDescription": "Arrastra y suelta archivos o haz clic para seleccionar",
+    "selectFiles": "Seleccionar Archivos",
+    "selectedFiles": "Archivos Seleccionados",
+    "processing": "Procesando...",
+    "process": "Procesar",
+    "confirmDelete": "¿Estás seguro de que quieres eliminar esta factura?"
+  },
+  "categories": {
+    "technology": "Tecnología",
+    "entertainment": "Entretenimiento",
+    "utilities": "Servicios Públicos",
+    "food": "Comida y Restaurantes",
+    "transportation": "Transporte",
+    "healthcare": "Salud",
+    "education": "Educación",
+    "shopping": "Compras",
+    "travel": "Viajes",
+    "other": "Otros"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "common": {
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "all": "All",
+    "status": "Status",
+    "category": "Category",
+    "dateRange": "Date Range",
+    "actions": "Actions",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "save": "Save",
+    "refresh": "Refresh",
+    "loading": "Loading...",
+    "daysBefore": "days before"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "loginButton": "Sign In",
+    "registerButton": "Create Account",
+    "loginSuccess": "Login successful!",
+    "loginError": "Invalid credentials",
+    "registerSuccess": "Account created successfully!"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of your financial data",
+    "uploadInvoice": "Upload Invoice",
+    "stats": {
+      "totalInvoices": "Total Invoices",
+      "monthlySpend": "Monthly Spend",
+      "activeSubscriptions": "Active Subscriptions",
+      "upcomingPayments": "Upcoming Payments"
+    },
+    "charts": {
+      "monthlySpending": "Monthly Spending Trend",
+      "categoryBreakdown": "Category Breakdown"
+    },
+    "recentInvoices": "Recent Invoices",
+    "upcomingSubscriptions": "Upcoming Subscriptions",
+    "noInvoices": "No invoices found",
+    "noSubscriptions": "No upcoming subscriptions"
+  },
+  "invoices": {
+    "title": "Invoices",
+    "subtitle": "Manage and track your invoices",
+    "upload": "Upload Invoice",
+    "list": "Invoice List",
+    "searchPlaceholder": "Search by vendor or description...",
+    "noInvoices": "No invoices found",
+    "uploadFirst": "Upload your first invoice",
+    "uploadTitle": "Upload Invoices",
+    "uploadDescription": "Drag and drop files or click to select",
+    "selectFiles": "Select Files",
+    "selectedFiles": "Selected Files",
+    "processing": "Processing...",
+    "process": "Process",
+    "confirmDelete": "Are you sure you want to delete this invoice?"
+  },
+  "invoice": {
+    "vendor": "Vendor",
+    "amount": "Amount",
+    "date": "Date",
+    "number": "Invoice Number",
+    "description": "Description",
+    "status": {
+      "paid": "Paid",
+      "pending": "Pending",
+      "overdue": "Overdue"
+    }
+  },
+  "subscriptions": {
+    "title": "Subscriptions",
+    "subtitle": "Manage your recurring subscriptions",
+    "add": "Add Subscription",
+    "active": "Active Subscriptions",
+    "monthlyTotal": "Monthly Total",
+    "nextPayment": "Next Payment",
+    "noSubscriptions": "No subscriptions found",
+    "getStarted": "Add your first subscription to get started",
+    "addFirst": "Add First Subscription",
+    "addTitle": "Add New Subscription",
+    "confirmDelete": "Are you sure you want to delete this subscription?"
+  },
+  "subscription": {
+    "name": "Name",
+    "namePlaceholder": "e.g., Netflix, Spotify",
+    "amount": "Amount",
+    "amountPlaceholder": "0.00",
+    "frequency": "Frequency",
+    "nextPayment": "Next Payment",
+    "reminder": "Reminder",
+    "reminderDays": "Reminder Days",
+    "reminderPlaceholder": "3",
+    "status": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "frequency": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "yearly": "Yearly"
+    }
+  },
+  "categories": {
+    "technology": "Technology",
+    "entertainment": "Entertainment",
+    "utilities": "Utilities",
+    "food": "Food & Dining",
+    "transportation": "Transportation",
+    "healthcare": "Healthcare",
+    "education": "Education",
+    "shopping": "Shopping",
+    "travel": "Travel",
+    "other": "Other"
+  },
+  "dateRange": {
+    "all": "All Time",
+    "thisMonth": "This Month",
+    "lastMonth": "Last Month",
+    "last3Months": "Last 3 Months",
+    "thisYear": "This Year"
+  },
+  "ai": {
+    "title": "AI Analysis",
+    "subtitle": "Smart insights and recommendations for your finances",
+    "runAnalysis": "Run Analysis",
+    "analyzing": "Analyzing...",
+    "spendingInsights": "Spending Insights",
+    "categoryAnalysis": "Category Analysis",
+    "recommendations": "Recommendations",
+    "subscriptionOptimization": "Subscription Optimization",
+    "fraudDetection": "Fraud Detection",
+    "confidence": "Confidence",
+    "potentialSavings": "Potential Savings",
+    "save": "Save",
+    "perMonth": "per month",
+    "noFraudDetected": "No Fraud Detected",
+    "allTransactionsSecure": "All your transactions appear secure",
+    "riskLevel": "Risk Level",
+    "priority": {
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "risk": {
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    }
+  }
+}

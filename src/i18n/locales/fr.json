@@ -1,0 +1,37 @@
+{
+  "common": {
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "all": "Tous",
+    "status": "Statut",
+    "category": "Catégorie",
+    "dateRange": "Plage de Dates",
+    "actions": "Actions",
+    "view": "Voir",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "refresh": "Actualiser",
+    "loading": "Chargement...",
+    "daysBefore": "jours avant"
+  },
+  "dashboard": {
+    "title": "Tableau de Bord",
+    "subtitle": "Aperçu de vos données financières",
+    "uploadInvoice": "Télécharger Facture"
+  },
+  "categories": {
+    "technology": "Technologie",
+    "entertainment": "Divertissement",
+    "utilities": "Services Publics",
+    "food": "Nourriture et Restaurants",
+    "transportation": "Transport",
+    "healthcare": "Santé",
+    "education": "Éducation",
+    "shopping": "Achats",
+    "travel": "Voyage",
+    "other": "Autres"
+  }
+}
